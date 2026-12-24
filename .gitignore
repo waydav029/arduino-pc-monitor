@@ -1,0 +1,19 @@
+# PyInstaller / build artifacts
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local backups & OS files
+backups/
+.DS_Store
+Thumbs.db
